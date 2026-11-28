@@ -22,13 +22,13 @@
   ],
   "icons": [
     {
-      "src": "./icon-512.png",
+      "src": "https://placehold.co/512x512/4f46e5/ffffff?text=SR",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icon-512.png",
+      "src": "https://placehold.co/512x512/4f46e5/ffffff?text=SR",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
